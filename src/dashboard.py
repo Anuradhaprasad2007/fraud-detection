@@ -2,7 +2,8 @@ import requests
 import streamlit as st
 import pandas as pd
 
-API_URL = "http://127.0.0.1:8000"  # change this one line when backend is deployed
+import os
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 
 st.set_page_config(page_title="Fraud Detection Dashboard", layout="wide")
 st.title("Fraud Detection in Online Payments")
